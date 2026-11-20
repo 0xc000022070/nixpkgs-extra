@@ -10,8 +10,8 @@ rustPlatform.buildRustPackage {
   src = fetchFromGitHub {
     owner = "luisnquin";
     repo = "hyprdrop";
-    rev = "416cef5ad183598159a5cc7e25e0be779578455d";
-    hash = "sha256-BRtonAqa0D4TKAAYIFX+dayVXPugnLinPTqZ9wFQb0w=";
+    rev = "68d8d737079ab846497afc141da5db7d4de09113";
+    hash = "sha256-EYtJ24mVLuYOQFmxcHIWRuczd4OnuANARkjRqEikc0o=";
   };
 
   nativeBuildInputs = [
