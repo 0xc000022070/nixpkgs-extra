@@ -56,11 +56,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1778909122,
-        "narHash": "sha256-wOg6lhMPlsBZX35e4fB3JzdyVfQo9xWuiWr9gBx5g0c=",
+        "lastModified": 1796779272,
+        "narHash": "sha256-6ZQYv4TT1oGT4rfc3ZFnv+cM6CWk8eR8ch2JE34Df7I=",
         "owner": "luisnquin",
         "repo": "hyprstfu",
-        "rev": "7af12f826cc6a99630b286bc50a98d383729a0e7",
+        "rev": "43f3c1399491ebd304bd3761290a2ed77cae3970",
         "type": "github"
       },
       "original": {
